@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/westeros-diagnostics-tools/Westeros.westeros-diagnostics-tools.main.iml" filepath="$PROJECT_DIR$/.idea/modules/westeros-diagnostics-tools/Westeros.westeros-diagnostics-tools.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/westeros-updater/Westeros.westeros-updater.main.iml" filepath="$PROJECT_DIR$/.idea/modules/westeros-updater/Westeros.westeros-updater.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/westeros-web-api/Westeros.westeros-web-api.main.iml" filepath="$PROJECT_DIR$/.idea/modules/westeros-web-api/Westeros.westeros-web-api.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/westeros-diagnostics-tools.main.iml" filepath="$PROJECT_DIR$/.idea/modules/westeros-diagnostics-tools.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/westeros-updater.main.iml" filepath="$PROJECT_DIR$/.idea/modules/westeros-updater.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1208616658/westeros-updater.westeros-diagnostics-tools.main.iml" filepath="$PROJECT_DIR$/.idea/modules/1208616658/westeros-updater.westeros-diagnostics-tools.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/westeros-web-api.main.iml" filepath="$PROJECT_DIR$/.idea/modules/westeros-web-api.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1208616658/westeros-web-api.westeros-diagnostics-tools.main.iml" filepath="$PROJECT_DIR$/.idea/modules/1208616658/westeros-web-api.westeros-diagnostics-tools.main.iml" />
+    </modules>
+  </component>
+</project>
